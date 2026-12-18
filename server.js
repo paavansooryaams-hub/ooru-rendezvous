@@ -11,7 +11,7 @@ const rooms = new Map();
 const CHARACTERS = ["Kutti", "Thala", "Rowdy", "Kutty"];
 const CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(__dirname));
 app.get("/health", (_, res) => res.json({ ok: true, game: "OORU RENDEZVOUS" }));
 
 function makeCode() {
